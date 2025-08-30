@@ -1,0 +1,15 @@
+2025-08-30 06:08:21 - root - INFO - [logger.py:190] - ============================================================
+2025-08-30 06:08:21 - root - INFO - [logger.py:191] - Sales Automation Platform - Logging System Initialized
+2025-08-30 06:08:21 - root - INFO - [logger.py:192] - Log Level: INFO
+2025-08-30 06:08:21 - root - INFO - [logger.py:193] - Log Directory: /home/runner/workspace/logs
+2025-08-30 06:08:21 - root - INFO - [logger.py:194] - ============================================================
+2025-08-30 06:08:22 - __main__ - INFO - [main.py:49] - Sales Automation Application initialized
+2025-08-30 06:08:22 - __main__ - INFO - [main.py:79] - Automation scheduler started
+2025-08-30 00:55:35 - root - INFO - [logger.py:190] - ============================================================
+2025-08-30 00:55:35 - root - INFO - [logger.py:191] - Sales Automation Platform - Logging System Initialized
+2025-08-30 00:55:35 - root - INFO - [logger.py:192] - Log Level: INFO
+2025-08-30 00:55:35 - root - INFO - [logger.py:193] - Log Directory: C:\Users\52449\Downloads\VentaAutomatica\VentaAutomatica\logs
+2025-08-30 00:55:35 - root - INFO - [logger.py:194] - ============================================================
+2025-08-30 00:55:36 - __main__ - INFO - [main.py:49] - Sales Automation Application initialized
+2025-08-30 00:55:36 - __main__ - INFO - [main.py:79] - Automation scheduler started
+2025-08-30 01:24:14 - __main__ - INFO - [main.py:125] - Application shutting down
